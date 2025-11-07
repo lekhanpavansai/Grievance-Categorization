@@ -1,0 +1,12 @@
+import pdfplumber
+import os
+
+pdf_path = os.path.join("data", "policy_docs", "HR Policy Manual 2023 (8).pdf")
+with pdfplumber.open("D:\HR Policy Manual 2023 (8).pdf") as pdf:
+    text = ""
+    for page in pdf.pages:
+        page_text = page.extract_text()
+        if page_text:
+            text += page_text + "\n"
+
+print(text[:500])  # Prints the first 500 characters for preview

@@ -1,0 +1,11 @@
+text,labels
+"My manager frequently changes my schedule without notice and speaks rudely to me.","manager conflict,workplace conduct"
+"I have not received my salary for the last month.","payroll"
+"My coworker makes inappropriate jokes that make me uncomfortable.","workplace conduct,harassment"
+"I was denied leave although I have sufficient balance.","leave"
+"I'm being asked to work overtime without extra pay.","payroll,workplace conduct"
+"My team lead ignores my ideas in meetings and gives me additional work unfairly.","manager conflict"
+"My leave requests are delayed with no clear reason.","leave"
+"I am threatened by my manager when I ask about my performance.","manager conflict,workplace conduct"
+"There is favoritism in task allocation by supervisors.","manager conflict,workplace conduct"
+"I witnessed harassment towards another employee in the office.","harassment"

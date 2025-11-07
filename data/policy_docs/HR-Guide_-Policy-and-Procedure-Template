@@ -1,0 +1,12 @@
+import pdfplumber
+import os
+
+pdf_path = os.path.join("data", "policy_docs", "HR-Guide_-Policy-and-Procedure-Template.pdf")
+with pdfplumber.open("D:\HR-Guide_-Policy-and-Procedure-Template.pdf") as pdf:
+    text = ""
+    for page in pdf.pages:
+        page_text = page.extract_text()
+        if page_text:  # Only add text if extraction was successful
+            text += page_text + "\n"
+
+print(text[:500])  # Print first 500 characters for preview

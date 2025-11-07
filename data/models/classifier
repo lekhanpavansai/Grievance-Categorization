@@ -1,0 +1,11 @@
+from transformers import BertForSequenceClassification, BertTokenizer
+
+# Load and train model on your grievance data (not shown here)
+model = BertForSequenceClassification.from_pretrained('bert-base-uncased', num_labels=2)
+tokenizer = BertTokenizer.from_pretrained('bert-base-uncased')
+
+# ...training code goes here...
+
+# Save model and tokenizer
+model.save_pretrained("models/classifier/")
+tokenizer.save_pretrained("models/classifier/")

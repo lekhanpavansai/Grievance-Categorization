@@ -1,0 +1,14 @@
+import pdfplumber
+import os
+
+# Use os.path to handle paths correctly
+pdf_path = os.path.join("data", "policy_docs", "HR POLICY.pdf")
+with pdfplumber.open(pdf_path) as pdf:
+    text = ""
+    for page in pdf.pages:
+        # guard against None from extract_text()
+        page_text = page.extract_text() or ""
+        text += page_text + "\n"
+
+# Now 'text' contains the policy's readable text!
+print(text[:500])  # print first 500 characters for preview
